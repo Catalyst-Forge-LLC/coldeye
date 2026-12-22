@@ -4,24 +4,24 @@
 
 
 :root {
-	--docs-stage: #0d1c2a;
-	--docs-stage-ink: #ffffff;
-	--docs-code: #0d1c2a;
-	--docs-code-ink: #e3edf4;
-	--docs-bg: #ffffff;
-	--docs-surface: #f3f8fb;
-	--docs-ink: #0d1c2a;
-	--docs-ink-soft: #2c4052;
-	--docs-ink-faint: #465a6b;
-	--docs-rule: #cfdde8;
-	--docs-accent: #1d5f92;
-	--docs-accent-strong: #0d1c2a;
+	--docs-stage: var(--stage, #e3edf4);
+	--docs-stage-ink: var(--stage-ink, #0d1c2a);
+	--docs-code: var(--code, #0d1c2a);
+	--docs-code-ink: var(--code-ink, #e3edf4);
+	--docs-bg: var(--bg, #ffffff);
+	--docs-surface: var(--surface, #ffffff);
+	--docs-ink: var(--ink, #0d1c2a);
+	--docs-ink-soft: var(--ink-soft, #465a6b);
+	--docs-ink-faint: var(--ink-faint, #465a6b);
+	--docs-rule: var(--rule, #cfdde8);
+	--docs-accent: var(--accent, #1d5f92);
+	--docs-accent-strong: var(--accent-strong, #0d1c2a);
 	--docs-sidebar-w: 15.5rem;
 	--docs-toc-w: 12rem;
-	--docs-font: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
-	--docs-display: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+	--docs-font: var(--font-sans, 'Archivo', 'Helvetica Neue', Arial, sans-serif);
+	--docs-display: var(--font-display, 'Archivo', 'Helvetica Neue', Arial, sans-serif);
 	--docs-mono: var(--font-mono, ui-monospace, monospace);
-	--docs-radius: var(--radius, 8px);
+	--docs-radius: var(--cta-radius, 0);
 }
 
 *,
