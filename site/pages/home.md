@@ -12,7 +12,41 @@ order: 0
 <a class="cta" href="/docs/install">Install Cold-eye</a>
 <p>You decide which edits to make. Reviewing leaves the original files unchanged.</p>
 </div>
-<div class="test">
+<div class="tests" data-demo="case=sitter" aria-live="polite">
+<label class="picker">Try it on <select data-pick="case"><option value="sitter">House-sitter notes</option><option value="recipe">A family recipe</option><option value="setup">A software setup guide</option></select></label>
+<div class="test" data-show="case=sitter">
+<div>
+<h2>House-sitter notes with a step missing</h2>
+<p>Let the dog out at 7.</p>
+<p class="gap" aria-hidden="true"></p>
+<p>Set the alarm when you leave.</p>
+</div>
+<div>
+<h2>What Cold-eye reports</h2>
+<p>Missing alarm code. The sitter lets the dog out, then has to guess how to lock up.</p>
+</div>
+<div>
+<h2>After you make the edit</h2>
+<p>Let the dog out at 7. The alarm code is on the card inside the pantry door. Set the alarm when you leave.</p>
+</div>
+</div>
+<div class="test" data-show="case=recipe" hidden>
+<div>
+<h2>A recipe with a step missing</h2>
+<p>Mix the dough and chill it for an hour.</p>
+<p class="gap" aria-hidden="true"></p>
+<p>Bake for 12 minutes.</p>
+</div>
+<div>
+<h2>What Cold-eye reports</h2>
+<p>Missing oven temperature. The baker chills the dough, then has to guess how hot the oven should be.</p>
+</div>
+<div>
+<h2>After you make the edit</h2>
+<p>Mix the dough and chill it for an hour. Heat the oven to 350°F. Bake for 12 minutes.</p>
+</div>
+</div>
+<div class="test" data-show="case=setup" hidden>
 <div>
 <h2>A setup guide with a step missing</h2>
 <p>Run <code>npm install</code>.</p>
@@ -29,9 +63,10 @@ order: 0
 <a href="/samples/setup-guide.cold-eye.md">Read the complete sample report</a>
 </div>
 </div>
+</div>
 </section>
 
-The guide above belongs to a fictional notes app. It shows an illustrative review and the author’s edit, not a recorded tool run.
+The examples above are fictional. They show an illustrative review and the author’s edit, not a recorded tool run.
 
 ## What it reads, writes, and changes
 
@@ -115,4 +150,6 @@ Leave sentence polish. Cheerleading and unfinished plans are a different review.
 
 Cold-eye is a readiness pass. It is not a code audit, a security audit, or a test run, unless those actions are the subject's own claimed checks. [Detangler](https://detangler.dev) finds structural tangles after edits. [Smell Check](https://smellcheck.dev) reviews prose register. [Misemphasis](https://misemphasis.com) reviews likely readings. A failed contract is not a preference about wording or layout.
 
-Built by [Catalyst Forge LLC](https://www.catalystforge.com). MIT.
+Built by [Catalyst Forge LLC](https://catalystforge.com/tools/). MIT.
+
+<script src="/demo.js" defer></script>

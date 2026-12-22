@@ -20,4 +20,4 @@ Cold-eye is a readiness pass. You can run it without other products. [Detangler]
 | Site | coldeye.dev |
 | GitHub | [Catalyst-Forge-LLC/coldeye](https://github.com/Catalyst-Forge-LLC/coldeye) |
 
-Maintained by [Catalyst Forge LLC](https://www.catalystforge.com). MIT licensed.
+Maintained by [Catalyst Forge LLC](https://catalystforge.com/tools/). MIT licensed.
