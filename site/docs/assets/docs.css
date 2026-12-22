@@ -1,18 +1,25 @@
 /* Docs shell. Colors and fonts come from the site theme.css (Genie). */
 
+@font-face { font-family: 'Archivo'; src: url('/fonts/archivo.woff2') format('woff2'); font-weight: 100 900; font-style: normal; font-stretch: 62% 125%; font-display: swap; }
+
+
 :root {
-	--docs-bg: var(--bg, #f0f8ff);
-	--docs-surface: var(--surface, #ffffff);
-	--docs-ink: var(--ink, #1a2333);
-	--docs-ink-soft: var(--ink-soft, #777777);
-	--docs-ink-faint: var(--ink-faint, #837f77);
-	--docs-rule: var(--rule, #d0e0f0);
-	--docs-accent: var(--accent, #2c7bb6);
-	--docs-accent-strong: var(--accent-strong, #1f5a8c);
+	--docs-stage: #0d1c2a;
+	--docs-stage-ink: #ffffff;
+	--docs-code: #0d1c2a;
+	--docs-code-ink: #e3edf4;
+	--docs-bg: #ffffff;
+	--docs-surface: #f3f8fb;
+	--docs-ink: #0d1c2a;
+	--docs-ink-soft: #2c4052;
+	--docs-ink-faint: #465a6b;
+	--docs-rule: #cfdde8;
+	--docs-accent: #1d5f92;
+	--docs-accent-strong: #0d1c2a;
 	--docs-sidebar-w: 15.5rem;
 	--docs-toc-w: 12rem;
-	--docs-font: var(--font-sans, Inter, system-ui, sans-serif);
-	--docs-display: var(--font-serif, Georgia, serif);
+	--docs-font: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+	--docs-display: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
 	--docs-mono: var(--font-mono, ui-monospace, monospace);
 	--docs-radius: var(--radius, 8px);
 }
@@ -371,4 +378,31 @@ a:hover {
 	.docs-main {
 		padding: 1.25rem 1rem 2.5rem;
 	}
+}
+
+/* Stage skin: the header carries the site's material. The reading page stays quiet. */
+.docs-top { background: var(--docs-stage); color: var(--docs-stage-ink); border: 0; backdrop-filter: none; min-height: 3.25rem; }
+.docs-brand, .docs-brand span, .docs-top-links a, .docs-top-links a:hover { color: inherit; }
+.docs-brand { font-family: var(--docs-display); font-size: 1.35rem; }
+.docs-brand span { font-weight: 400; }
+.docs-top-links { font-size: 1rem; }
+.docs-top-links a:hover { text-decoration: underline; text-underline-offset: 0.3em; }
+.docs-nav-section h2, .docs-toc h2 { font-size: 0.95rem; letter-spacing: 0; text-transform: none; }
+.docs-nav-section a { font-size: 1rem; }
+.docs-toc, .docs-toc .toc-h3 { font-size: 0.92rem; }
+.docs-article > h1 { font-size: clamp(2.4rem, 5vw, 3.6rem); line-height: 1.04; letter-spacing: -0.02em; text-wrap: balance; }
+.docs-article h2 { font-family: var(--docs-display); font-size: 1.75rem; line-height: 1.15; }
+.docs-article h3 { font-family: var(--docs-font); font-size: 1.15rem; }
+.docs-article pre { background: var(--docs-code); color: var(--docs-code-ink); font-size: 0.95rem; }
+.docs-pager .label { font-size: 0.9rem; letter-spacing: 0; text-transform: none; }
+:is(a, button):focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+.docs-article { overflow-wrap: anywhere; }
+.docs-article table { display: block; overflow-x: auto; overflow-wrap: normal; }
+@media (max-width: 760px) {
+	.docs-top { flex-wrap: wrap; gap: 0.25rem 0.9rem; }
+	.docs-top-links { margin-left: 0; gap: 0.9rem; }
+	.docs-top-links a[href='/docs/install'] { display: none; }
+	.docs-article :not(pre) > code { overflow-wrap: anywhere; }
+	.docs-pager { flex-wrap: wrap; }
+	.docs-article td > code { overflow-wrap: normal; }
 }

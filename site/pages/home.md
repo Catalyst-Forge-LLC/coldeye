@@ -4,37 +4,34 @@ description: "About to share a README, guide, skill, or site? Cold-eye gives you
 order: 0
 ---
 
-<section class="value-hero" aria-label="Cold-eye overview">
-<div class="value-intro"><div class="value-headline">
-<p class="value-kind">Review skill for your AI agent</p>
-<h1>Find the gaps that leave users stuck.</h1></div>
-<div class="value-pitch"><p class="value-lede">About to share a README, guide, skill, or site? Cold-eye gives your AI agent a repeatable review method. You get a report that quotes the problem, explains where a new user gets stuck, and tells you what to fix before the handoff.</p>
-<div class="cta-row"><a class="cta cta-primary" href="/docs/install">Install Cold-eye</a><a class="cta cta-secondary" href="#one-example-illustrative">See before, report, and after</a></div>
-<p class="value-limit">You receive a Markdown critique with prioritized fixes. You decide which edits to make; reviewing leaves the original files unchanged.</p></div>
+<section class="stage" id="one-example-illustrative" aria-label="Cold-eye overview">
+<img class="eye" src="/art/eye.webp" alt="" width="1100" height="672">
+<div class="copy">
+<h1><span>Find </span><span>the gaps </span><span>that leave </span><span>users stuck.</span></h1>
+<p class="lede">About to share a README, guide, skill, or site? Cold-eye gives your AI agent a repeatable review method. You get a report that quotes the problem, explains where a new user gets stuck, and tells you what to fix before the handoff.</p>
+<a class="cta" href="/docs/install">Install Cold-eye</a>
+<p>You decide which edits to make. Reviewing leaves the original files unchanged.</p>
 </div>
-<figure class="value-proof worked-example" id="one-example-illustrative" tabindex="-1">
-<figcaption>From a blocked setup to a usable guide</figcaption>
-<p class="example-context">A fictional notes app. Its setup guide omits a launch command that already exists in the app’s <code>package.json</code>.</p>
-<section class="example-step" aria-labelledby="example-before">
-<h2 id="example-before"><span>1 · Before</span> The user installs it, then gets stuck</h2>
-<blockquote><p>Run <code>npm install</code>.<br>Launch the app.</p></blockquote>
+<div class="test">
+<div>
+<h2>A setup guide with a step missing</h2>
+<p>Run <code>npm install</code>.</p>
+<p class="gap" aria-hidden="true"></p>
+<p>Launch the app.</p>
+</div>
+<div>
+<h2>What Cold-eye reports</h2>
+<p>Missing launch command. The reader installs the dependencies, then has to guess how to open the app.</p>
+</div>
+<div>
+<h2>After you make the edit</h2>
+<p>Run <code>npm install</code>, then <code>npm start</code>. Open the local URL printed in the terminal.</p>
+<a href="/samples/setup-guide.cold-eye.md">Read the complete sample report</a>
+</div>
+</div>
 </section>
-<section class="example-step example-report" aria-labelledby="example-report">
-<h2 id="example-report"><span>2 · Cold-eye’s report</span> The missing step, located and explained</h2>
-<p class="example-file">Excerpt from <code>README.cold-eye.md</code></p>
-<p><strong>F-001 · Missing launch command</strong><br><code>README.md → Quick start</code></p>
-<p><strong>Cold reader:</strong> Installs the dependencies, then has to guess how to open the app.</p>
-<p><strong>Put:</strong> Add <code>npm start</code>, the command defined in <code>package.json</code>, and say how to recognize a successful launch.</p>
-</section>
-<section class="example-step example-after" aria-labelledby="example-after">
-<h2 id="example-after"><span>3 · After you make the edit</span> The guide now gets them to the app</h2>
-<blockquote><p>Run <code>npm install</code>, then <code>npm start</code>.<br>Open the local URL printed in the terminal. You should see the Notes page.</p></blockquote>
-<p class="example-payoff">A new user can finish setup without asking you for the missing step.</p>
-</section>
-<p class="value-note">Illustrative review and author’s edit, not a recorded tool run. Sample commands belong to the fictional app.</p>
-<a class="example-download" href="/samples/setup-guide.cold-eye.md">Read the complete sample report →</a>
-</figure>
-</section>
+
+The guide above belongs to a fictional notes app. It shows an illustrative review and the author’s edit, not a recorded tool run.
 
 ## What it reads, writes, and changes
 
